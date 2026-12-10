@@ -18,7 +18,7 @@ def cavityQuadratic (kappa theta gamma S P : ℝ) : ℝ :=
 sector nonnegative. -/
 theorem cavityQuadratic_nonnegative
     (kappa theta gamma S P : ℝ)
-    (hkappa : 0 < kappa) (_htheta : 0 ≤ theta)
+    (hkappa : 0 < kappa)
     (hdet : gamma ^ 2 ≤ 4 * kappa * theta) :
     0 ≤ cavityQuadratic kappa theta gamma S P := by
   have hsquare : 0 ≤ (2 * kappa * S - gamma * P) ^ 2 := sq_nonneg _

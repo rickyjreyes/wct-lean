@@ -117,24 +117,53 @@ def smulDimensionless (w : Float) (a : Tagged) : Tagged :=
 
 end Tagged
 
-/-- Aggregate a numeric value over a list of tagged inputs using zipped weights.
-    The dimension tag of the result is fixed to the asserted `d`,
-    regardless of inputs — this is the whole point: by construction
-    the operator preserves the declared dimension. -/
-def weightedSum (d : Dim) (xs : List Tagged) (ws : List Float) : Tagged :=
-  let pairs := xs.zip ws
-  let v := pairs.foldl (fun acc (xw : Tagged × Float) => acc + xw.2 * xw.1.value) 0.0
-  ⟨v, d⟩
+/-- Check every input dimension before aggregating values. -/
+def allSameDim (d : Dim) : List Tagged → Bool
+  | [] => true
+  | x :: xs => decide (x.dim = d) && allSameDim d xs
 
-/-- The weighted sum's dimension tag is exactly the asserted `d`. -/
-@[simp] theorem weightedSum_dim (d : Dim) (xs : List Tagged) (ws : List Float) :
-    (weightedSum d xs ws).dim = d := rfl
+theorem allSameDim_of (d : Dim) (xs : List Tagged)
+    (h : ∀ x ∈ xs, x.dim = d) : allSameDim d xs = true := by
+  induction xs with
+  | nil => rfl
+  | cons a xs ih =>
+    have ha : a.dim = d := h a (by simp)
+    have ht : ∀ x ∈ xs, x.dim = d := fun x hx => h x (by simp [hx])
+    simp [allSameDim, ha, ih ht]
 
-/-- Stated more directly: a weighted average of inverse-length quantities
-    has inverse-length dimension. -/
+/-- Aggregate the zipped weights only when every input has the declared
+dimension. Mixed or incorrectly tagged inputs are explicitly rejected. -/
+def weightedSum (d : Dim) (xs : List Tagged) (ws : List Float) : Option Tagged :=
+  if allSameDim d xs then
+    let pairs := xs.zip ws
+    let v := pairs.foldl (fun acc (xw : Tagged × Float) => acc + xw.2 * xw.1.value) 0.0
+    some ⟨v, d⟩
+  else none
+
+/-- Every accepted result has the validated dimension. -/
+theorem weightedSum_dim (d : Dim) (xs : List Tagged) (ws : List Float) (out : Tagged)
+    (h : weightedSum d xs ws = some out) : out.dim = d := by
+  by_cases hc : allSameDim d xs = true
+  · simp [weightedSum, hc] at h
+    cases h
+    rfl
+  · simp [weightedSum, hc] at h
+
+/-- A weighted average of inverse-length quantities succeeds and
+the resulting dimension is inverse length. -/
 theorem weighted_average_preserves_dimension
     (xs : List Tagged) (ws : List Float)
-    (_h : ∀ x ∈ xs, x.dim = inverseLengthDim) :
-    (weightedSum inverseLengthDim xs ws).dim = inverseLengthDim := rfl
+    (h : ∀ x ∈ xs, x.dim = inverseLengthDim) :
+    ∃ out, weightedSum inverseLengthDim xs ws = some out ∧ out.dim = inverseLengthDim := by
+  have hc := allSameDim_of inverseLengthDim xs h
+  unfold weightedSum
+  rw [if_pos hc]
+  exact ⟨_, rfl, rfl⟩
+
+/-- Regression: the old unchecked implementation silently relabelled mass
+as inverse length. The checked implementation must reject that input. -/
+theorem weightedSum_rejects_wrong_dimension :
+    weightedSum inverseLengthDim [⟨0.0, massDim⟩] [1.0] = none := by
+  rfl
 
 end WCTLean
