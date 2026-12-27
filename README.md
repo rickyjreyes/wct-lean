@@ -301,3 +301,13 @@ A missing import, nonstandard axiom or source-audit failure blocks certification
 ## Second-pass adversarial integrity audit
 
 See [the remediation ledger](docs/SECOND_PASS_PROOF_INTEGRITY.md) for precise scope, remaining physical and computational obligations, and required independent verification policy. Neither the unified abstract diagnostic nor the canonical pointwise curvature expression proves the original PDE or its dimensional stability. Exact-head build and axiom audit are required before acceptance.
+
+## Licence
+
+**All rights reserved.** You may run this repository for non-commercial scientific review,
+verification and replication, and publish what you find, including criticism. Any other use,
+including commercial use and redistribution, needs the author's written permission, and no patent
+licence is granted. The [LICENSE](LICENSE) has the full terms. It is a custom licence that legal
+counsel has not yet reviewed.
+
+Third-party material and works published elsewhere keep their own licences.
