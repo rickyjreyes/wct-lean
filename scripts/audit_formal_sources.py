@@ -251,6 +251,7 @@ def main() -> None:
     tracked_paths = inventory(ROOT, args.container_inventory)
     tooling = {ROOT / p for p in (
         "lakefile.lean",
+        "papers/structured-curvature-integral-limits/verify.lean",
         "scripts/analytic_integrity_axioms.lean",
         "scripts/complex_closure_nonuniqueness_axiom_audit.lean",
         "scripts/complex_curvature_limit_axiom_audit.lean",
