@@ -1,0 +1,23 @@
+import WCTLean.Models.CurvatureDominatedIntegrals
+import WCTLean.Models.CurvatureGlobalEnvelope
+import WCTLean.Models.CurvatureLpLimit
+import WCTLean.Models.CurvatureMultiplicativeLaplacian
+import WCTLean.Models.CurvatureNodalObstruction
+import WCTLean.Models.CurvatureStructuredDominatedLimit
+
+#print axioms WCTLean.theta_no_gap_domination
+#print axioms WCTLean.theta_no_gap_error_majorant
+#print axioms WCTLean.theta_regularization_error_le
+#print axioms WCTLean.theta_regularization_eLpNorm_le
+#print axioms WCTLean.theta_regularization_tendsto_Lp
+#print axioms WCTLean.theta_node_scale_error
+#print axioms WCTLean.theta_no_uniform_limit_near_nodes
+#print axioms WCTLean.multiplicative_laplacian_quotient_bound
+#print axioms WCTLean.multiplicative_laplacian_quotient_memLp
+#print axioms WCTLean.theta_multiplicative_laplacian_eLpNorm_le
+#print axioms WCTLean.theta_multiplicative_laplacian_memLp
+#print axioms WCTLean.theta_multiplicative_laplacian_energy_bound
+#print axioms WCTLean.curvature_integral_limit_of_multiplicative_laplacian
+#print axioms WCTLean.curvature_energy_integral_limit_of_multiplicative_laplacian
+#print axioms WCTLean.curvature_integral_dominated_limit
+#print axioms WCTLean.curvature_squared_integral_dominated_limit

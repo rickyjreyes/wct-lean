@@ -1,0 +1,23 @@
+{
+  "repository": "wct-lean",
+  "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378",
+  "comparison_receipt": {
+    "name": "Lean formal reproducibility",
+    "sha": "a1e3ab515589332b5a1fb62a77f0faddef5f4378",
+    "id": 45723438380,
+    "url": "https://github.com/rickyjreyes/wct-lean/actions/runs/45723438380",
+    "changed": []
+  },
+  "lean_files": 108,
+  "lexical_declarations": 801,
+  "coverage_classes": {
+    "unreviewed": 785,
+    "new-root-mapped": 16
+  },
+  "theorem_lemma_source_count": 439,
+  "marker_files": 0,
+  "new_mapped_roots": 16,
+  "existing_tex": [],
+  "existing_pdf_paths_including_mirrors": [],
+  "declaration_scan": "Heuristic lexical record only; not Lean environment enumeration. Local declarations, generated names, other constructors and signatures may be missed; private names are not kernel mangled. Marker flags include textual occurrences, not transitive dependencies. No per-declaration validation or novelty status inferred. All unreviewed and related-module-only rows remain open. Historical ledgers may be stale; existing-ledger-reference is not a verified coverage percentage."
+}

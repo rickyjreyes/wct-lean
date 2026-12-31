@@ -1,0 +1,229 @@
+\documentclass[11pt]{article}
+\pdfmapfile{+cm.map}
+\pdfmapfile{+symbols.map}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{xurl}
+\usepackage[hidelinks]{hyperref}
+\renewcommand{\labelitemi}{\ensuremath{\bullet}}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\setlength{\emergencystretch}{2em}
+\title{Conditional Curvature Integral Limits Through Nodal Sets}
+\author{Richard J. Reyes\\{\small Independent Researcher}\\{\small ORCID: \href{https://orcid.org/0009-0005-5975-8718}{0009-0005-5975-8718}}}
+\date{December 30, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We study removal of a modulus-squared regulator from a complex curvature quotient on an arbitrary measure space. A supplied multiplicative relation between the Laplacian datum and the field gives an integrable potential majorant, even on a nodal set of positive measure. Under explicit $L^1$ and $L^2$ assumptions respectively, the curvature integral and squared-curvature integral converge. We also distinguish this mechanism from the quantitative $L^p$ estimate under a uniform field gap and from the unbounded error possible on varying near-zero jets. The paper gives proofs of the conditional estimates and maps them to maintained Lean statements. The multiplicative relation is a hypothesis, and the integrals do not constitute a complete nonlinear field energy.
+\end{abstract}
+\noindent\textbf{Keywords:} regularized quotient, nodal sets, dominated convergence, Bochner integral, Lean 4.\\
+\textbf{MSC 2020:} 28A20, 46E30, 68V15.
+
+\section{Introduction and notation}
+The regularized complex reciprocal is useful in models in which a Laplacian datum is divided by a complex amplitude. The elementary fixed-field estimates and convergence arguments use standard measure theory \cite{folland}. The earlier mathematical manuscript on the corrected operator treats positivity and convergence away from nodes \cite{previous}. Here the additional focus is the multiplicative-Laplacian sufficient condition and the exact integral limits through arbitrary nodal sets, as formalized in \cite{source}.
+
+For complex numbers $z,L$ and real $\varepsilon,\alpha$ put
+\[
+D_\varepsilon(z)=|z|^2+\varepsilon^2 e^{-2\alpha |z|^2},\qquad
+\Theta_\varepsilon(L,z)=-L\frac{\overline z}{D_\varepsilon(z)} .
+\]
+Adopt the totalized convention $a/0=0$, also for $\varepsilon=z=0$. The unregularized comparison is $\Theta_0=-L/z$ with that convention. If $z\ne0$ and $r=|z|^2$, $q=\varepsilon^2e^{-2\alpha r}$, then
+\begin{equation}\label{eq:ratio}
+\Theta_\varepsilon(L,z)=-\frac Lz \frac r{r+q}.
+\end{equation}
+For fixed nonzero $z$ this tends to $-L/z$ from either side as $\varepsilon\to0$. At $z=0$ the numerator vanishes, so the same limit holds in the specified convention.
+
+\section{Two different estimates}
+\begin{theorem}\label{thm:envelope}
+For all $L,z,\varepsilon,\alpha$,
+\[
+|\Theta_\varepsilon(L,z)|\le |L/z|,
+\qquad
+|\Theta_\varepsilon(L,z)-\Theta_0(L,z)|\le 2|L/z|.
+\]
+\end{theorem}
+\begin{proof}
+At zero both sides vanish. Else $0\le r/(r+q)\le1$, so \eqref{eq:ratio} gives the first bound. Apply the triangle inequality to this bound and $|\Theta_0|=|L/z|$ for the second. Direct subtraction of \eqref{eq:ratio} even gives the factor one in the difference; the factor-two version is the mapped declaration.
+\end{proof}
+
+\begin{proposition}\label{prop:gap}
+Assume $\alpha\ge0$ and $|z|\ge\delta>0$. Then
+\[
+|\Theta_\varepsilon-\Theta_0|
+\le\frac{\varepsilon^2}{\delta^3}|L|.
+\]
+For measurable fields on a measure space satisfying this gap almost everywhere with $L\in L^p$, $1\le p\le\infty$, the same bound holds in $L^p$ norm, with $|L|$ replaced by $\|L\|_p$.
+\end{proposition}
+\begin{proof}
+Subtract \eqref{eq:ratio} from $\Theta_0$ in absolute value. Since $q\le\varepsilon^2$,
+\[
+|\Theta_\varepsilon-\Theta_0|
+=\frac{|L|}{|z|}\frac{q}{r+q}
+\le |L|\frac{\varepsilon^2}{|z|^3}.
+\]
+The norm bound follows by monotonicity and homogeneity of the $L^p$ norm, including the essential supremum for $p=\infty$. The bound implies norm convergence for fixed $\delta$ and $L$.
+\end{proof}
+A uniform gap on the whole of $\mathbb R^d$ is incompatible with finite $L^2$ mass for $d\ge1$, since integrating $|\psi|^2\ge\delta^2$ over arbitrarily large balls gives unbounded mass.
+
+\begin{proposition}\label{prop:node}
+Given $\eta>0$ and a real bound $K$, there are $0<\varepsilon<\eta$ and a nonzero amplitude with error greater than $K$, even with $\alpha=0$, $L=1$.
+\end{proposition}
+\begin{proof}
+Choose the real amplitude $z=\varepsilon>0$. Now $r=q=\varepsilon^2$,
+\[
+\Theta_\varepsilon=-1/(2\varepsilon),\quad
+\Theta_0=-1/\varepsilon,\quad
+|\Theta_\varepsilon-\Theta_0|=1/(2\varepsilon).
+\]
+Take $\varepsilon<\min(\eta,1/[2(|K|+1)])$. This is a family of input jets that varies with the regulator; it does not contradict pointwise convergence for a fixed field.
+\end{proof}
+
+\section{A multiplicative relation at nodal sets}
+Let $(X,\mathcal A,\mu)$ be a measure space and let $\psi,V:X\to\mathbb C$ be almost-everywhere strongly measurable. Suppose the supplied field-derivative datum is $L=V\psi$, with the product identity interpreted a.e. All results are stated for representative functions, and null changes do not affect the integrals.
+\begin{theorem}\label{thm:potential}
+For every real regulator and $\alpha$, 
+\[
+\left|\frac{V\psi}{\psi}\right|\le |V|,\qquad
+|\Theta_\varepsilon(V\psi,\psi)|\le |V|
+\quad\text{a.e.}
+\]
+If $V\in L^p$ for $1\le p\le\infty$, then both expressions belong to $L^p$ and the curvature $L^p$ norm is at most $\|V\|_p$. Its squared density is bounded by $|V|^2$.
+\end{theorem}
+\begin{proof}
+Where $\psi\ne0$, the first quotient equals $V$ exactly. Where $\psi=0$, the quotient is zero by convention. Theorem~\ref{thm:envelope} gives the second inequality. All operations involved are Borel measurable, including totalized division on the closed zero set, hence these expressions are a.e. strongly measurable. Monotonicity of the relevant norm proves the membership and norm bound. Squaring the nonnegative pointwise bound gives the final assertion.
+\end{proof}
+
+\begin{theorem}\label{thm:integrals}
+Under the same relation and measurability hypotheses:
+\begin{enumerate}
+\item If $V\in L^1$ and $|V|$ is integrable, then the Bochner integrals satisfy
+\[
+\int_X\Theta_\varepsilon(V\psi,\psi)\,d\mu
+\longrightarrow -\int_X (V\psi)/\psi\,d\mu .
+\]
+\item If $V\in L^2$ and $|V|^2$ is integrable, then
+\[
+\int_X|\Theta_\varepsilon(V\psi,\psi)|^2\,d\mu
+\longrightarrow \int_X |(V\psi)/\psi|^2\,d\mu .
+\]
+Both limits are as $\varepsilon\to0$, for any fixed real $\alpha$.
+\end{enumerate}
+\end{theorem}
+\begin{proof}
+For every sequence $\varepsilon_j\to0$, \eqref{eq:ratio} gives pointwise convergence away from zeros; both sides are zero on the zero set. Theorem~\ref{thm:potential} supplies respective integrable dominators $|V|$ and $|V|^2$ independent of $j$. Dominated convergence \cite{folland}, applied componentwise in $\mathbb C$ in the first case, proves the stated limits along all sequences. The sequential characterization of continuity in the real parameter then gives the limits. The explicit integrability hypotheses match those supplied to the Lean integral statements.
+\end{proof}
+
+\begin{corollary}\label{cor:direct}
+The integral and squared-density limits also hold for arbitrary a.e. strongly measurable $L,\psi$, if the corresponding $L^1$ or $L^2$ integrability of the totalized quotient $L/\psi$ is assumed directly.
+\end{corollary}
+\begin{proof}
+Use the same pointwise argument with dominator $|L/\psi|$ or its square, supplied by Theorem~\ref{thm:envelope}.
+\end{proof}
+
+\section{Example and scope}
+On the unit interval with Lebesgue measure set $\psi(x)=x$, $V(x)=1$, $L(x)=x$, and $\alpha=0$, considered only as supplied measurable data. There is no positive essential amplitude gap, but $\Theta_\varepsilon=-x^2/(x^2+\varepsilon^2)$ tends a.e. to $-1$ and the two integrals tend to $-1$ and $1$ respectively. This example does not say $L$ is the classical Laplacian of $x$. The theorem is equally valid on a positive-measure zero set; the comparison is then zero there.
+
+The multiplicative identity and integrability are hypotheses, not consequences established for every solution of a nonlinear fourth-order model. The results concern a fixed field and supplied Laplacian datum. They neither determine a unique regularization nor justify a passage to the limit in nonlinear PDE solutions. 
+
+
+\appendix
+\section{Formal statement correspondence and reproducibility}
+The source snapshot is \cite{source}. Lean and Mathlib versions are v4.23.0.
+The list below names the exported theorem declarations supporting the
+numbered statements. Supplementary observations and human-readable
+rearrangements are distinguished in the text. The formal result
+is the precise Lean statement with its premises.
+
+The repository Lean workflow succeeded at this source commit.
+Successful run: \url{https://github.com/rickyjreyes/wct-lean/actions/runs/45723438380}. Source: \url{https://github.com/rickyjreyes/wct-lean/tree/a1e3ab515589332b5a1fb62a77f0faddef5f4378}. A fresh root-specific axiom audit on the manuscript branch is pending at drafting time.
+
+\paragraph{Module} \url{WCTLean.Models.CurvatureDominatedIntegrals}.
+\begin{itemize}
+\item \url{WCTLean.curvature_integral_dominated_limit}: statement~\ref{cor:direct}. Direct integrable quotient norm.
+\item \url{WCTLean.curvature_squared_integral_dominated_limit}: statement~\ref{cor:direct}. Direct integrable quotient square.
+\end{itemize}
+
+\paragraph{Module} \url{WCTLean.Models.CurvatureGlobalEnvelope}.
+\begin{itemize}
+\item \url{WCTLean.theta_no_gap_domination}: statement~\ref{thm:envelope}. Pointwise bound.
+\item \url{WCTLean.theta_no_gap_error_majorant}: statement~\ref{thm:envelope}. Factor two error majorant.
+\end{itemize}
+
+\paragraph{Module} \url{WCTLean.Models.CurvatureLpLimit}.
+\begin{itemize}
+\item \url{WCTLean.theta_regularization_error_le}: statement~\ref{prop:gap}. Pointwise estimate under amplitude gap.
+\item \url{WCTLean.theta_regularization_eLpNorm_le}: statement~\ref{prop:gap}. Extended-valued seminorm estimate.
+\item \url{WCTLean.theta_regularization_tendsto_Lp}: statement~\ref{prop:gap}. Norm convergence under membership and measurability.
+\item \url{WCTLean.theta_node_scale_error}: statement~\ref{prop:node}. Exact diagonal error.
+\end{itemize}
+
+\paragraph{Module} \url{WCTLean.Models.CurvatureMultiplicativeLaplacian}.
+\begin{itemize}
+\item \url{WCTLean.multiplicative_laplacian_quotient_bound}: statement~\ref{thm:potential}. Totalized quotient bound.
+\item \url{WCTLean.multiplicative_laplacian_quotient_memLp}: statement~\ref{thm:potential}. Membership.
+\item \url{WCTLean.theta_multiplicative_laplacian_eLpNorm_le}: statement~\ref{thm:potential}. Seminorm bound.
+\item \url{WCTLean.theta_multiplicative_laplacian_memLp}: statement~\ref{thm:potential}. Membership.
+\item \url{WCTLean.theta_multiplicative_laplacian_energy_bound}: statement~\ref{thm:potential}. Square bound.
+\end{itemize}
+
+\paragraph{Module} \url{WCTLean.Models.CurvatureNodalObstruction}.
+\begin{itemize}
+\item \url{WCTLean.theta_no_uniform_limit_near_nodes}: statement~\ref{prop:node}. Unbounded error for varying jets.
+\end{itemize}
+
+\paragraph{Module} \url{WCTLean.Models.CurvatureStructuredDominatedLimit}.
+\begin{itemize}
+\item \url{WCTLean.curvature_integral_limit_of_multiplicative_laplacian}: statement~\ref{thm:integrals}. Bochner integral with explicit integrable potential norm.
+\item \url{WCTLean.curvature_energy_integral_limit_of_multiplicative_laplacian}: statement~\ref{thm:integrals}. Square-integral with explicit integrable square.
+\end{itemize}
+
+\paragraph{Verification commands.}
+From the repository root, using the pinned toolchain (the cache download
+requires network access):
+\begin{verbatim}
+lake update
+lake exe cache get
+lake build
+lake env lean \
+  papers/structured-curvature-integral-limits/verify.lean
+\end{verbatim}
+Inspect all reported transitive axiom sets. Standard permitted dependencies
+are \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound};
+unresolved or extra axioms must be reported. Verify the root-specific CI
+receipt before labeling this manuscript fully verified.
+
+\paragraph{Attribution and review.}
+The mathematical results originate in the cited repository and are attributed
+to Richard J. Reyes. OpenAI ChatGPT (GPT-6.2) assisted with the present
+manuscript exposition, source comparison and typesetting. Earlier research
+model provenance is not asserted without additional records. This draft is
+prepared for author review and has not undergone independent peer review.
+\begin{thebibliography}{1}
+
+\bibitem{folland}
+Gerald~B. Folland.
+\newblock {\em Real Analysis: Modern Techniques and Their Applications}.
+\newblock Wiley, 2 edition, 1999.
+\newblock ISBN 9780471317166.
+
+\bibitem{previous}
+Richard~J. Reyes.
+\newblock M2 + e17: Positivity and singular-limit consistency of the
+  regularized curvature operator.
+\newblock
+  \url{https://github.com/rickyjreyes/math/blob/e280ef3aecaeafabf639f54bff6c322ff5422523/papers/regularized-curvature-operator/main.tex},
+  2026.
+
+\bibitem{source}
+Richard~J. Reyes.
+\newblock wct-lean: Lean source repository.
+\newblock
+  \url{https://github.com/rickyjreyes/wct-lean/tree/a1e3ab515589332b5a1fb62a77f0faddef5f4378},
+  2026.
+\newblock Pinned source revision.
+
+\end{thebibliography}
+\end{document}

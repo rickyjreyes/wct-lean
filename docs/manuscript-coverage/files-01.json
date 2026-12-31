@@ -1,0 +1,848 @@
+[
+  {
+    "file": "Main.lean",
+    "blob_sha": "9e3eb08a236a1b85cb9f89b267ea497e63ae600b",
+    "imports": [
+      "MyProject"
+    ],
+    "lexical_declarations": 1,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject.lean",
+    "blob_sha": "bb3ee5ae4f776060daeec05888f89cf4a116f8b1",
+    "imports": [
+      "MyProject.Basic",
+      "MyProject.Theta.Definitions",
+      "MyProject.Theta.Entropy",
+      "MyProject.Theta.Dynamics",
+      "MyProject.Theta.Baselines",
+      "MyProject.LeanTests.Sanity",
+      "MyProject.LeanTests.EntropyMonotone",
+      "MyProject.LeanTests.Attractor",
+      "MyProject.LeanTests.DimensionFailure",
+      "MyProject.Falsification",
+      "MyProject.LeanTests.IntegrityRegression"
+    ],
+    "lexical_declarations": 1,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/Basic.lean",
+    "blob_sha": "1cfd05bda6129661075c6383bd0926155fc0d535",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 30,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/Falsification.lean",
+    "blob_sha": "4584d1a371d0def4c64ad0e1b764be8868870457",
+    "imports": [
+      "MyProject.Theta.Entropy",
+      "MyProject.Theta.Dynamics",
+      "MyProject.Theta.Baselines",
+      "MyProject.LeanTests.DimensionFailure"
+    ],
+    "lexical_declarations": 10,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/LeanTests/Attractor.lean",
+    "blob_sha": "343c2deaefef92066691fbfaa020c02cec6caea7",
+    "imports": [
+      "MyProject.Theta.Dynamics"
+    ],
+    "lexical_declarations": 1,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/LeanTests/DimensionFailure.lean",
+    "blob_sha": "0456915750b7bb4773026700297098648e183a35",
+    "imports": [
+      "MyProject.Theta.Definitions"
+    ],
+    "lexical_declarations": 14,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/LeanTests/EntropyMonotone.lean",
+    "blob_sha": "2ccae5f3dab64ce24b958e8f9a5461f1807abd0c",
+    "imports": [
+      "MyProject.Theta.Entropy"
+    ],
+    "lexical_declarations": 1,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/LeanTests/IntegrityRegression.lean",
+    "blob_sha": "0c8514ae50e35aa47252e4a4da99e3bab0f61ee0",
+    "imports": [
+      "MyProject.Basic",
+      "MyProject.Falsification"
+    ],
+    "lexical_declarations": 3,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/LeanTests/Sanity.lean",
+    "blob_sha": "deb0d671285460c3530ef573b30cee9d1ee4f848",
+    "imports": [
+      "MyProject.Theta.Definitions"
+    ],
+    "lexical_declarations": 1,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/Theta/Baselines.lean",
+    "blob_sha": "9d0220a57c07cf1eedf78d50e9c76cad8ed2ecc9",
+    "imports": [
+      "MyProject.Theta.Definitions"
+    ],
+    "lexical_declarations": 4,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/Theta/Core.lean",
+    "blob_sha": "008b0bb5383568c25ef04bfbdd413b658fb30f70",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 10,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/Theta/Definitions.lean",
+    "blob_sha": "9d93b9665cb50fbeb5d99d469bc1e6b344eb524c",
+    "imports": [
+      "MyProject.Theta.Core"
+    ],
+    "lexical_declarations": 8,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/Theta/Dynamics.lean",
+    "blob_sha": "53818c11412846b722e73fa52ac07b9f36d25178",
+    "imports": [
+      "MyProject.Theta.Definitions"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "MyProject/Theta/Entropy.lean",
+    "blob_sha": "6d02bed36b823b14262f5ae74cf0eacb8d6ea7ba",
+    "imports": [
+      "MyProject.Theta.Definitions"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean.lean",
+    "blob_sha": "950a0a67e96aa4c8ac68c885ed0cee6c563dff29",
+    "imports": [
+      "WCTLean.Main"
+    ],
+    "lexical_declarations": 0,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Contracts/Analytic.lean",
+    "blob_sha": "24e0755b63e8fe20ffeee8b8d70dc49e4c7fa8d0",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.ComplexCurvature"
+    ],
+    "lexical_declarations": 34,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Contracts/UniformCurvatureDenominator.lean",
+    "blob_sha": "4ca5901b28c7b36b18c31b22bff762a72747f700",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.ComplexCurvature"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Curvature.lean",
+    "blob_sha": "e2430854625201615d319e2669eb982fc466bc63",
+    "imports": [
+      "WCTLean.Dimension"
+    ],
+    "lexical_declarations": 7,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/DerivedAudit.lean",
+    "blob_sha": "c5911584b56770160f67c0ec0ffc6c3dc813c9bf",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Energy",
+      "WCTLean.Models.PhaseFlux"
+    ],
+    "lexical_declarations": 30,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Dimension.lean",
+    "blob_sha": "5e46f6809e0cf8c1a4e96777a68bb0c32dd4a194",
+    "imports": [],
+    "lexical_declarations": 31,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Energy.lean",
+    "blob_sha": "cda13c6c33f0187719de5612c794952bb9e9734c",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Fourier.lean",
+    "blob_sha": "e27466558082c646a497f20b24af10e12ad75107",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 2,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Koide.lean",
+    "blob_sha": "59f618e736ec1a16caaedbf63420f00445ccaaa8",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Main.lean",
+    "blob_sha": "55ad45520c254bed914a644d6612c88fd8a17bd5",
+    "imports": [
+      "WCTLean.Models.D4Binding",
+      "WCTLean.Models.D4Analytical",
+      "WCTLean.Models.D4Closure",
+      "WCTLean.Registry",
+      "WCTLean.Dimension",
+      "WCTLean.Curvature",
+      "WCTLean.Energy",
+      "WCTLean.Koide",
+      "WCTLean.Fourier",
+      "WCTLean.Contracts.Analytic",
+      "WCTLean.Contracts.UniformCurvatureDenominator",
+      "WCTLean.Models.CurvatureOperator",
+      "WCTLean.Models.ComplexCurvature",
+      "WCTLean.Models.ComplexCurvatureLimit",
+      "WCTLean.Models.ComplexClosureNonuniqueness",
+      "WCTLean.Models.S004JetVariation",
+      "WCTLean.Models.S004TwoComponentVariation",
+      "WCTLean.Models.S004FullSpatialJet",
+      "WCTLean.Models.S004EulerCoefficients",
+      "WCTLean.Models.S004IntervalGreen",
+      "WCTLean.Models.S004TemporalEuler",
+      "WCTLean.Models.S004SpatialEuler",
+      "WCTLean.Models.S004SpacetimeFubini",
+      "WCTLean.Models.S004SpacetimeGreen",
+      "WCTLean.Models.S004SpacetimeEuler",
+      "WCTLean.Models.S004SpacetimeActionBridge",
+      "WCTLean.Models.S004SpacetimeStrongBridge",
+      "WCTLean.Models.S004SpacetimeEulerPairing",
+      "WCTLean.Models.S004ContinuousAdmissibility",
+      "WCTLean.Models.S004ClassicalDensity",
+      "WCTLean.Models.S004ClassicalField",
+      "WCTLean.Models.S004ClassicalPeriodicity",
+      "WCTLean.Models.S004PeriodicAdmissible",
+      "WCTLean.Models.S004EulerSeparation",
+      "WCTLean.Models.S004ContinuousEuler",
+      "WCTLean.Models.S004BoundaryWeightedEuler",
+      "WCTLean.Models.S004FirstSpatialTraceEuler",
+      "WCTLean.Models.S004CompatibleFields",
+      "WCTLean.Models.S004FullSpatialIntegratedVariation",
+      "WCTLean.Models.S004IntegratedVariation",
+      "WCTLean.Models.S004PrincipalDegeneracy",
+      "WCTLean.Models.S004VacuumOnset",
+      "WCTLean.Models.S004AmplitudeAnnulus",
+      "WCTLean.Models.CorrectedWeightCalculus",
+      "WCTLean.Models.CorrectedWeightDirection",
+      "WCTLean.Models.PhaseFlux",
+      "WCTLean.Models.RestDensity",
+      "WCTLean.Models.Locking",
+      "WCTLean.Models.BandPass",
+      "WCTLean.Models.AlgebraicChecks",
+      "WCTLean.Models.CoverageExpansion",
+      "WCTLean.Models.NarrowCanonicalCoverage",
+      "WCTLean.Models.RegistryOnlyClosures",
+      "WCTLean.Models.FiniteLoopAndDrag",
+      "WCTLean.Models.DerivedConstraints",
+      "WCTLean.Models.LogFlow",
+      "WCTLean.Models.GhostModes",
+      "WCTLean.Models.Collider",
+      "WCTLean.Models.KoideDerivation",
+      "WCTLean.Models.UnifiedOperator",
+      "WCTLean.Models.CompactDynamics",
+      "WCTLean.Models.ClosureFormalization",
+      "WCTLean.Models.FormalUpgrades",
+      "WCTLean.ResolvedAudit",
+      "WCTLean.DerivedAudit",
+      "WCTLean.Models.CurvatureDominatedIntegrals",
+      "WCTLean.Models.CurvatureGlobalEnvelope",
+      "WCTLean.Models.CurvatureLpLimit",
+      "WCTLean.Models.CurvatureMultiplicativeLaplacian",
+      "WCTLean.Models.CurvatureNodalObstruction",
+      "WCTLean.Models.CurvatureQuantitativeLimit",
+      "WCTLean.Models.CurvatureStructuredDominatedLimit",
+      "WCTLean.Models.M6BAdmissibleClass",
+      "WCTLean.Models.M6BFamilyLimit",
+      "WCTLean.Models.M6BGlobalPhase",
+      "WCTLean.Models.OscillatoryNoncoercivity"
+    ],
+    "lexical_declarations": 2,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/AlgebraicChecks.lean",
+    "blob_sha": "711dab8b32e7d273c240ea2e2c3efeeed6ea0183",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 25,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/BandPass.lean",
+    "blob_sha": "6b65f6829d316cf153d719251f5e98f76123e7e7",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 13,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/ClosureFormalization.lean",
+    "blob_sha": "a3bf53437391f84d8ff07e059c76e172cdd42cbd",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.CompactDynamics"
+    ],
+    "lexical_declarations": 11,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/Collider.lean",
+    "blob_sha": "d7fd2b9a309b70f24fa8dbbfa56a5c5ae13adb13",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.GhostModes"
+    ],
+    "lexical_declarations": 3,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CompactDynamics.lean",
+    "blob_sha": "96eaec246f311a6ffd36e43d6cb106cdea0cbf0b",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/ComplexClosureNonuniqueness.lean",
+    "blob_sha": "42cf28c652c602caccd404576026f44925389d9f",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.ComplexCurvature"
+    ],
+    "lexical_declarations": 11,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/ComplexCurvature.lean",
+    "blob_sha": "42572778a7d3ba3eca6b718b55b8d3ef4c41d3c3",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 11,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/ComplexCurvatureLimit.lean",
+    "blob_sha": "37ba9ceaf230013183862945d0a522be84d94957",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.ComplexCurvature"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CorrectedWeightCalculus.lean",
+    "blob_sha": "3e93af3a5b7035553440641f2c1084ba175f44f8",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Contracts.UniformCurvatureDenominator"
+    ],
+    "lexical_declarations": 9,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CorrectedWeightDirection.lean",
+    "blob_sha": "d6b9220c4568ef0fbf0bbc6a549a7bc3b092dfc0",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.CorrectedWeightCalculus"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CoverageExpansion.lean",
+    "blob_sha": "1747c2d3e74e6b76da771ff1734a4d51b1f79628",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 29,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CurvatureDominatedIntegrals.lean",
+    "blob_sha": "17d519df09a4f3cac97178b71dfa6e5c662acec2",
+    "imports": [
+      "WCTLean.Models.CurvatureGlobalEnvelope"
+    ],
+    "lexical_declarations": 2,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CurvatureGlobalEnvelope.lean",
+    "blob_sha": "e8d91060fcc1be3f6ff86a0ccb4aac1c0a3a3036",
+    "imports": [
+      "WCTLean.Models.CurvatureLpLimit"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CurvatureLpLimit.lean",
+    "blob_sha": "44255395d574232260fa085abe462b8d7504922f",
+    "imports": [
+      "WCTLean.Models.ComplexCurvatureLimit"
+    ],
+    "lexical_declarations": 9,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CurvatureMultiplicativeLaplacian.lean",
+    "blob_sha": "33d928d5af2a01869de96e907226ed01f4cb4701",
+    "imports": [
+      "WCTLean.Models.CurvatureDominatedIntegrals"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CurvatureNodalObstruction.lean",
+    "blob_sha": "0837cb0d2fcf2d21c62e8e08d17698aaa9a8c1b4",
+    "imports": [
+      "WCTLean.Models.CurvatureMultiplicativeLaplacian"
+    ],
+    "lexical_declarations": 1,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CurvatureOperator.lean",
+    "blob_sha": "21eec91baf935cb1aadbe5c3f8da35e7c27bbc8e",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CurvatureQuantitativeLimit.lean",
+    "blob_sha": "803e748ed402405aee2a5800f57f24339c526df7",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.ComplexCurvature"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/CurvatureStructuredDominatedLimit.lean",
+    "blob_sha": "6829ea02cb2f12717e861c1f7eda32032478b474",
+    "imports": [
+      "WCTLean.Models.CurvatureNodalObstruction"
+    ],
+    "lexical_declarations": 2,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/D4Analytical.lean",
+    "blob_sha": "c60dcc7fd20129a1be685717cabe1396c1fd8504",
+    "imports": [
+      "WCTLean.Models.D4Binding"
+    ],
+    "lexical_declarations": 15,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/D4Binding.lean",
+    "blob_sha": "0985c59046426121a5bfe111bcfd6d53b3fb0e2d",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 45,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/D4Closure.lean",
+    "blob_sha": "75254184e5332154339372becc0524251e638d6b",
+    "imports": [
+      "WCTLean.Models.D4Analytical"
+    ],
+    "lexical_declarations": 7,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/DerivedConstraints.lean",
+    "blob_sha": "400f161413d63ec497997ed38daef80623977c43",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 17,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/FiniteLoopAndDrag.lean",
+    "blob_sha": "67971574f08460ec8ea947571c5cf43b3f02a958",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.NarrowCanonicalCoverage"
+    ],
+    "lexical_declarations": 8,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/FormalUpgrades.lean",
+    "blob_sha": "02b703059c48a6f13298343dd8b6268792eda076",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 16,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/GhostModes.lean",
+    "blob_sha": "6d5e5cb1de5b4f008e09513787813bc4ad99ed03",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/KoideDerivation.lean",
+    "blob_sha": "ab7f9be9333984c5ddbfb3999415cf9129c2ad06",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Koide"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/Locking.lean",
+    "blob_sha": "1708f80592ef934d8736864294c23e42bdf83bd6",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 8,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/LogFlow.lean",
+    "blob_sha": "6d963468dce9a6b5e092882bdd98cd1832112ce6",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 10,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/M6BAdmissibleClass.lean",
+    "blob_sha": "f35b3b16957872c30702d7bb4a433196554bf029",
+    "imports": [
+      "WCTLean.Models.M6BGlobalPhase"
+    ],
+    "lexical_declarations": 4,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/M6BFamilyLimit.lean",
+    "blob_sha": "138e5b6bacd854e8f53bf35b908277794f43ee5d",
+    "imports": [
+      "WCTLean.Models.ComplexClosureNonuniqueness",
+      "WCTLean.Models.ComplexCurvatureLimit"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/M6BGlobalPhase.lean",
+    "blob_sha": "299a97765e11aa47c99970c61f7b39be75fce69c",
+    "imports": [
+      "WCTLean.Models.M6BFamilyLimit"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/NarrowCanonicalCoverage.lean",
+    "blob_sha": "4fc1ee9b423073ff7a002fba3985112a3029832c",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/OscillatoryNoncoercivity.lean",
+    "blob_sha": "3e82ad5982aa8bcef0ecc6badad1335a5e6ae0f7",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 3,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/PhaseFlux.lean",
+    "blob_sha": "36c221caaf9b6ab063c94b33796bc392707fc35c",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 9,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/RegistryOnlyClosures.lean",
+    "blob_sha": "0d39c118ea99ae3e1e49e2a40e2316e06a6548ad",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.ComplexCurvature"
+    ],
+    "lexical_declarations": 18,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/RestDensity.lean",
+    "blob_sha": "a510ad98e06442e280c43bd149ea9933efff253f",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 3,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004AmplitudeAnnulus.lean",
+    "blob_sha": "e1459a9d874cdc1c67a0d5fbbf68512246039fcf",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004PrincipalDegeneracy"
+    ],
+    "lexical_declarations": 8,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004BoundaryWeightedEuler.lean",
+    "blob_sha": "f86493d2367f095612684b9c35e98a9cb16d8632",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004ContinuousEuler"
+    ],
+    "lexical_declarations": 13,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004ClassicalDensity.lean",
+    "blob_sha": "98bee0cb67e0bb37f5ffc7fe2bc60d2c24796fc3",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004ContinuousAdmissibility",
+      "WCTLean.Models.S004FullSpatialIntegratedVariation"
+    ],
+    "lexical_declarations": 6,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004ClassicalField.lean",
+    "blob_sha": "b47784bb2ac95d42678903d055f5d2ae7cc5f61e",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004ClassicalDensity"
+    ],
+    "lexical_declarations": 8,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004ClassicalPeriodicity.lean",
+    "blob_sha": "af2939be53866f441379667b5e509b0375f81e99",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004ClassicalField"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004CompatibleFields.lean",
+    "blob_sha": "b11f030d7c1c984ef03e631b9663ccc1da217465",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004FullSpatialIntegratedVariation"
+    ],
+    "lexical_declarations": 11,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004ContinuousAdmissibility.lean",
+    "blob_sha": "588903dcaf80790014f2f279835540fe21a01706",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.CorrectedWeightDirection",
+      "WCTLean.Models.S004SpacetimeEulerPairing",
+      "WCTLean.Models.S004SpacetimeFubini"
+    ],
+    "lexical_declarations": 9,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004ContinuousEuler.lean",
+    "blob_sha": "8fb3fdb73896bb8eed3695ddd8496bda114bca53",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004EulerSeparation",
+      "WCTLean.Models.S004SpacetimeFubini"
+    ],
+    "lexical_declarations": 4,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004EulerCoefficients.lean",
+    "blob_sha": "d2f51ac211c411b4cbd8cc26a4013d7bfa09bfca",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004FullSpatialJet"
+    ],
+    "lexical_declarations": 12,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004EulerSeparation.lean",
+    "blob_sha": "26a294854495379b4d119d2050717ca2c8f54676",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004SpacetimeEuler"
+    ],
+    "lexical_declarations": 4,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004FirstSpatialTraceEuler.lean",
+    "blob_sha": "cb46e7452e6a3e8a3e7f1388ed161d60edad34d6",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004BoundaryWeightedEuler",
+      "WCTLean.Models.S004EulerSeparation"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004FullSpatialIntegratedVariation.lean",
+    "blob_sha": "cfaa3c41ca1ef3aeec26912251fd3b05ac331400",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004FullSpatialJet"
+    ],
+    "lexical_declarations": 3,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004FullSpatialJet.lean",
+    "blob_sha": "88859d468745d335a51912573a501e3528f28eca",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004TwoComponentVariation"
+    ],
+    "lexical_declarations": 9,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004IntegratedVariation.lean",
+    "blob_sha": "c98749fda618a24af4202c1e8e31fd038011541d",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004TwoComponentVariation"
+    ],
+    "lexical_declarations": 3,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004IntervalGreen.lean",
+    "blob_sha": "28b6f76a5ac28ddf11a3014fc15d19fbe65605b3",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 4,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004JetVariation.lean",
+    "blob_sha": "647b94d75fb5250bb70845182aed9b50590c07dc",
+    "imports": [
+      "Mathlib"
+    ],
+    "lexical_declarations": 8,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004PeriodicAdmissible.lean",
+    "blob_sha": "e846cdfe7bdb4a1ddc65d998476d0537e0a20866",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004ClassicalPeriodicity",
+      "WCTLean.Models.S004ClassicalField"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004PrincipalDegeneracy.lean",
+    "blob_sha": "ee9474ce2b7504ee28c74f98be2a684f99880d27",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.CorrectedWeightCalculus"
+    ],
+    "lexical_declarations": 4,
+    "lexical_proof_markers": []
+  },
+  {
+    "file": "WCTLean/Models/S004SpacetimeActionBridge.lean",
+    "blob_sha": "d95d3f0a93734f1e2c563bf1a998c2e5601abaf8",
+    "imports": [
+      "Mathlib",
+      "WCTLean.Models.S004ContinuousEuler",
+      "WCTLean.Models.S004SpacetimeEuler"
+    ],
+    "lexical_declarations": 5,
+    "lexical_proof_markers": []
+  }
+]
