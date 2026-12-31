@@ -1,0 +1,146 @@
+[
+  {
+    "module": "WCTLean.Models.CurvatureGlobalEnvelope",
+    "name": "WCTLean.theta_no_gap_domination",
+    "label": "thm:envelope",
+    "scope": "Pointwise bound.",
+    "file": "WCTLean/Models/CurvatureGlobalEnvelope.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureGlobalEnvelope",
+    "name": "WCTLean.theta_no_gap_error_majorant",
+    "label": "thm:envelope",
+    "scope": "Factor two error majorant.",
+    "file": "WCTLean/Models/CurvatureGlobalEnvelope.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureLpLimit",
+    "name": "WCTLean.theta_regularization_error_le",
+    "label": "prop:gap",
+    "scope": "Pointwise estimate under amplitude gap.",
+    "file": "WCTLean/Models/CurvatureLpLimit.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureLpLimit",
+    "name": "WCTLean.theta_regularization_eLpNorm_le",
+    "label": "prop:gap",
+    "scope": "Extended-valued seminorm estimate.",
+    "file": "WCTLean/Models/CurvatureLpLimit.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureLpLimit",
+    "name": "WCTLean.theta_regularization_tendsto_Lp",
+    "label": "prop:gap",
+    "scope": "Norm convergence under membership and measurability.",
+    "file": "WCTLean/Models/CurvatureLpLimit.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureLpLimit",
+    "name": "WCTLean.theta_node_scale_error",
+    "label": "prop:node",
+    "scope": "Exact diagonal error.",
+    "file": "WCTLean/Models/CurvatureLpLimit.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureNodalObstruction",
+    "name": "WCTLean.theta_no_uniform_limit_near_nodes",
+    "label": "prop:node",
+    "scope": "Unbounded error for varying jets.",
+    "file": "WCTLean/Models/CurvatureNodalObstruction.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureMultiplicativeLaplacian",
+    "name": "WCTLean.multiplicative_laplacian_quotient_bound",
+    "label": "thm:potential",
+    "scope": "Totalized quotient bound.",
+    "file": "WCTLean/Models/CurvatureMultiplicativeLaplacian.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureMultiplicativeLaplacian",
+    "name": "WCTLean.multiplicative_laplacian_quotient_memLp",
+    "label": "thm:potential",
+    "scope": "Membership.",
+    "file": "WCTLean/Models/CurvatureMultiplicativeLaplacian.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureMultiplicativeLaplacian",
+    "name": "WCTLean.theta_multiplicative_laplacian_eLpNorm_le",
+    "label": "thm:potential",
+    "scope": "Seminorm bound.",
+    "file": "WCTLean/Models/CurvatureMultiplicativeLaplacian.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureMultiplicativeLaplacian",
+    "name": "WCTLean.theta_multiplicative_laplacian_memLp",
+    "label": "thm:potential",
+    "scope": "Membership.",
+    "file": "WCTLean/Models/CurvatureMultiplicativeLaplacian.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureMultiplicativeLaplacian",
+    "name": "WCTLean.theta_multiplicative_laplacian_energy_bound",
+    "label": "thm:potential",
+    "scope": "Square bound.",
+    "file": "WCTLean/Models/CurvatureMultiplicativeLaplacian.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureStructuredDominatedLimit",
+    "name": "WCTLean.curvature_integral_limit_of_multiplicative_laplacian",
+    "label": "thm:integrals",
+    "scope": "Bochner integral with explicit integrable potential norm.",
+    "file": "WCTLean/Models/CurvatureStructuredDominatedLimit.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureStructuredDominatedLimit",
+    "name": "WCTLean.curvature_energy_integral_limit_of_multiplicative_laplacian",
+    "label": "thm:integrals",
+    "scope": "Square-integral with explicit integrable square.",
+    "file": "WCTLean/Models/CurvatureStructuredDominatedLimit.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureDominatedIntegrals",
+    "name": "WCTLean.curvature_integral_dominated_limit",
+    "label": "cor:direct",
+    "scope": "Direct integrable quotient norm.",
+    "file": "WCTLean/Models/CurvatureDominatedIntegrals.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  },
+  {
+    "module": "WCTLean.Models.CurvatureDominatedIntegrals",
+    "name": "WCTLean.curvature_squared_integral_dominated_limit",
+    "label": "cor:direct",
+    "scope": "Direct integrable quotient square.",
+    "file": "WCTLean/Models/CurvatureDominatedIntegrals.lean",
+    "manuscript": "papers/structured-curvature-integral-limits/main.tex",
+    "source_commit": "a1e3ab515589332b5a1fb62a77f0faddef5f4378"
+  }
+]
